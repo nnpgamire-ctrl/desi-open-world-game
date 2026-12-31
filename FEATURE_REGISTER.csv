@@ -1,0 +1,25 @@
+Feature_ID,Category,Feature_Name,Priority,Dependencies,Status,Implementation_Path,Asset_References,Test_IDs,Known_Limitations,Owner,Last_Updated
+F-001,Core,Godot 4.3 Project & Android Compatibility Setup,P0,None,IN PROGRESS,godot/project.godot,godot/assets/textures/poster_key_art.jpg,T-001,Adapted from UE5 to Godot 4.3 per feasibility report,Studio,2026-12-31
+F-002,World,Connected Open World Districts (10+ Zones),P0,F-001,NOT STARTED,godot/scenes/world/OpenWorld.tscn,godot/scripts/world/WorldBuilder.gd,T-002,Procedural modular city geometry for mobile performance,Studio,2026-12-31
+F-003,World,24h Day/Night Cycle & Dynamic Weather (Rain/Fog/Storm),P0,F-002,NOT STARTED,godot/scripts/autoload/WorldStateManager.gd,godot/assets/shaders/wet_asphalt.gdshader,T-003,,Studio,2026-12-31
+F-004,World,Minimap Full Map & GPS Waypoint Routing,P0,F-002,NOT STARTED,godot/scripts/ui/MinimapHUD.gd,,T-004,,Studio,2026-12-31
+F-005,Characters,6 Core Cast Characters (Hero Lucy RDX Diya Zayn Sheru),P0,F-001,NOT STARTED,godot/scripts/characters/CharacterRig.gd,,T-005,Procedural articulated 3D character meshes with clothing & accessories,Studio,2026-12-31
+F-006,Characters,Player Customisation & Outfit Switching,P1,F-005,NOT STARTED,godot/scripts/ui/CustomisationMenu.gd,,T-006,,Studio,2026-12-31
+F-007,Animation,Locomotion Combat & Vehicle Enter/Exit Animations,P0,F-005,NOT STARTED,godot/scripts/characters/PlayerController.gd,,T-007,Procedural bone & blend animation system,Studio,2026-12-31
+F-008,Audio,Hindi Neural Dubbing with Distinct Character Voices,P0,F-001,NOT STARTED,tools/generate_hindi_voices.py,godot/assets/audio/voices/,T-008,Generated via edge-tts + ffmpeg in CI build,Studio,2026-12-31
+F-009,Animation,Zero-Lag Real-Time Lip-Sync & Jaw/Mouth Rig,P0,F-005;F-008,NOT STARTED,godot/scripts/characters/VoiceLipSync.gd,,T-009,,Studio,2026-12-31
+F-010,Dialogue,Hinglish Subtitle Bar & Branching Dialogue Choices,P0,F-008,NOT STARTED,godot/scripts/ui/DialogueUI.gd,godot/data/dialogues.json,T-010,,Studio,2026-12-31
+F-011,Vehicles,Drivable Cars Bikes Bus Police Cruiser Boat & Helicopter,P0,F-002,NOT STARTED,godot/scripts/vehicles/VehicleController.gd,,T-011,,Studio,2026-12-31
+F-012,AI,Lane Traffic System & Pedestrian Crowd Simulation,P0,F-002;F-011,NOT STARTED,godot/scripts/ai/TrafficManager.gd,,T-012,,Studio,2026-12-31
+F-013,AI,Ambient Wildlife (City Birds/Dogs/Coastal),P2,F-002,NOT STARTED,godot/scripts/ai/WildlifeManager.gd,,T-013,,Studio,2026-12-31
+F-014,Interiors,Enterable Buildings (Safehouse Shops Garage Hospital HQ),P0,F-002,NOT STARTED,godot/scripts/world/InteriorPortal.gd,,T-014,,Studio,2026-12-31
+F-015,Economy,Wallet Shops Inventory Garages & Property Ownership,P0,F-014,NOT STARTED,godot/scripts/autoload/EconomyManager.gd,godot/data/items_and_shops.json,T-015,,Studio,2026-12-31
+F-016,Story,5-Chapter Main Story + Repeatable Side Missions & Events,P0,F-010;F-011,NOT STARTED,godot/scripts/autoload/MissionManager.gd,godot/data/missions.json,T-016,,Studio,2026-12-31
+F-017,Combat,Non-Graphic Combat Stamina Health & 5-Star Police Pursuit,P0,F-005;F-012,NOT STARTED,godot/scripts/characters/CombatSystem.gd,,T-017,,Studio,2026-12-31
+F-018,UI,Mobile HUD In-Game Smartphone Settings & Pause Menu,P0,F-001,NOT STARTED,godot/scripts/ui/PhoneUI.gd,,T-018,,Studio,2026-12-31
+F-019,Audio,Procedural SFX Engine Audio Ambient Soundscape & Radio Music,P1,F-001,NOT STARTED,godot/scripts/autoload/AudioManager.gd,,T-019,,Studio,2026-12-31
+F-020,Multiplayer,Authoritative ENet Server LAN/Direct Multiplayer & Chat Moderation,P1,F-001,NOT STARTED,godot/scripts/autoload/NetworkManager.gd,,T-020,Public cloud server requires external VPS deployment,Studio,2026-12-31
+F-021,Performance,Quality Presets (Low/Med/High/Ultra) LODs & FPS Monitoring,P0,F-002,NOT STARTED,godot/scripts/autoload/SettingsManager.gd,,T-021,,Studio,2026-12-31
+F-022,SaveLoad,Versioned Save Slots Autosave Checksum & Backup Recovery,P0,F-015;F-016,NOT STARTED,godot/scripts/autoload/SaveManager.gd,,T-022,,Studio,2026-12-31
+F-023,Accessibility,Touch Layout Scaling Left-Handed Mode Subtitles & Controller,P0,F-018,NOT STARTED,godot/scripts/ui/TouchControls.gd,,T-023,,Studio,2026-12-31
+F-024,Release,GitHub Actions CI Headless Tests & Signed Android APK Build,P0,F-001,NOT STARTED,.github/workflows/build-android.yml,,T-024,Physical device install test pending user download,Studio,2026-12-31

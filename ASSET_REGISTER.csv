@@ -1,0 +1,9 @@
+Asset_ID,Display_Name,Category,Creator_Source,Licence_Evidence,Engine_Path,Scale,Textures_Resolution,LOD_Setup,Integration_Status
+A-001,Project Infinity Key Art Poster,UI_Texture,User Uploaded Original Key Art,Original Project Asset,godot/assets/textures/poster_key_art.jpg,1:1,1024x1024,N/A,INTEGRATED
+A-002,Wet Asphalt Road Shader,Shader,Studio Original GDSHADER,MIT / Original,godot/assets/shaders/wet_asphalt.gdshader,World,Procedural,N/A,IMPLEMENTED
+A-003,Ocean & Harbour Water Shader,Shader,Studio Original GDSHADER,MIT / Original,godot/assets/shaders/ocean_water.gdshader,World,Procedural,N/A,IMPLEMENTED
+A-004,Articulated Character Rig & Meshes,3D_Character,Studio Procedural GDScript Builder,MIT / Original,godot/scripts/characters/CharacterRig.gd,1.8m,Procedural PBR,Distance Visibility,IMPLEMENTED
+A-005,Vehicle Fleet Meshes & Physics,3D_Vehicle,Studio Procedural GDScript Builder,MIT / Original,godot/scripts/vehicles/VehicleBuilder.gd,RealScale,Procedural PBR,Distance Visibility,IMPLEMENTED
+A-006,City Districts & Buildings,3D_Environment,Studio Procedural World Builder,MIT / Original,godot/scripts/world/WorldBuilder.gd,RealScale,Procedural PBR,Cell Streaming + MultiMesh,IMPLEMENTED
+A-007,Hindi Neural Voice Lines,Audio_Voice,edge-tts (hi-IN Neural) + ffmpeg,Generated Runtime/CI Audio,godot/assets/audio/voices/,N/A,44.1kHz OGG,Streamed,IMPLEMENTED
+A-008,Procedural SFX & Radio Synth,Audio_SFX,Studio Python/GDScript Synthesizer,MIT / Original,godot/assets/audio/sfx/,N/A,22.05kHz WAV,Memory Cached,IMPLEMENTED

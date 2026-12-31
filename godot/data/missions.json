@@ -1,0 +1,169 @@
+{
+  "missions": [
+    {
+      "id": "ch1_crown_rise",
+      "chapter": 1,
+      "title": "Naya Sheher, Nayi Kahani",
+      "giver": "Lucy",
+      "reward_cash": 5000,
+      "repeatable": false,
+      "requires": "",
+      "steps": [
+        {
+          "type": "reach",
+          "label": "Meet Lucy & RDX at Crown Plaza",
+          "target": [0, 1.5, 4],
+          "radius": 9.0,
+          "dialogue_id": "intro_1"
+        },
+        {
+          "type": "drive",
+          "label": "Drive your Infinity GT to Harbour Docks",
+          "target": [110, 1.5, 85],
+          "radius": 14.0,
+          "dialogue_id": "sheru_meet_1"
+        }
+      ]
+    },
+    {
+      "id": "ch2_sheru_pact",
+      "chapter": 2,
+      "title": "Sheru Ka Paigam",
+      "giver": "Sheru Boss",
+      "reward_cash": 8500,
+      "repeatable": false,
+      "requires": "ch1_crown_rise",
+      "steps": [
+        {
+          "type": "drive",
+          "label": "Intercept rival stash at Industrial Zone",
+          "target": [135, 1.5, -35],
+          "radius": 14.0,
+          "dialogue_id": "sheru_deal"
+        },
+        {
+          "type": "reach",
+          "label": "Return to Safehouse Penthouse",
+          "target": [-95, 1.5, -80],
+          "radius": 12.0
+        }
+      ]
+    },
+    {
+      "id": "ch3_diya_intel",
+      "chapter": 3,
+      "title": "Diya Ka Jaal",
+      "giver": "Diya",
+      "reward_cash": 12000,
+      "repeatable": false,
+      "requires": "ch2_sheru_pact",
+      "steps": [
+        {
+          "type": "reach",
+          "label": "Meet Diya at Financial Bank Plaza",
+          "target": [-65, 1.5, 10],
+          "radius": 10.0,
+          "dialogue_id": "diya_intel_1"
+        },
+        {
+          "type": "drive",
+          "label": "Escape to Beach Boardwalk",
+          "target": [0, 1.5, 130],
+          "radius": 16.0
+        }
+      ]
+    },
+    {
+      "id": "ch4_zayn_blackout",
+      "chapter": 4,
+      "title": "Zayn Aur Blackout",
+      "giver": "Zayn",
+      "reward_cash": 16000,
+      "repeatable": false,
+      "requires": "ch3_diya_intel",
+      "steps": [
+        {
+          "type": "reach",
+          "label": "Reach Airport Helipad",
+          "target": [-140, 1.5, 95],
+          "radius": 16.0,
+          "dialogue_id": "zayn_heli_1"
+        },
+        {
+          "type": "reach",
+          "label": "Fly/Drive over Infinity Stadium",
+          "target": [70, 1.5, -95],
+          "radius": 22.0
+        }
+      ]
+    },
+    {
+      "id": "ch5_crown_finale",
+      "chapter": 5,
+      "title": "Crown On Top (Finale)",
+      "giver": "Full Crew",
+      "reward_cash": 50000,
+      "repeatable": false,
+      "requires": "ch4_zayn_blackout",
+      "steps": [
+        {
+          "type": "reach",
+          "label": "Unite the Crew at Downtown Crown Plaza",
+          "target": [0, 1.5, 0],
+          "radius": 12.0,
+          "dialogue_id": "finale_1"
+        }
+      ]
+    },
+    {
+      "id": "side_street_race",
+      "chapter": 0,
+      "title": "Coastal Street Race",
+      "giver": "Lucy",
+      "reward_cash": 3500,
+      "repeatable": true,
+      "requires": "",
+      "steps": [
+        {
+          "type": "drive",
+          "label": "Hit the Beach Start Line",
+          "target": [-20, 1.5, 118],
+          "radius": 12.0,
+          "time_limit": 90.0,
+          "dialogue_id": "race_start"
+        },
+        {
+          "type": "drive",
+          "label": "Sprint to Harbour Finish",
+          "target": [110, 1.5, 118],
+          "radius": 16.0,
+          "time_limit": 90.0
+        }
+      ]
+    },
+    {
+      "id": "side_desi_delivery",
+      "chapter": 0,
+      "title": "Desi Express Delivery",
+      "giver": "Purana Bazaar",
+      "reward_cash": 2000,
+      "repeatable": true,
+      "requires": "",
+      "steps": [
+        {
+          "type": "reach",
+          "label": "Pickup parcel at Purana Bazaar",
+          "target": [48, 1.5, 12],
+          "radius": 10.0
+        },
+        {
+          "type": "reach",
+          "label": "Deliver to City Hospital",
+          "target": [-48, 1.5, -62],
+          "radius": 12.0,
+          "time_limit": 120.0
+        }
+      ]
+    }
+  ]
+}

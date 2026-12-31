@@ -1,0 +1,15 @@
+# Godot 4 generated files
+godot/.godot/
+godot/.import/
+godot/export/
+*.apk
+*.aab
+*.keystore
+*.jks
+*.p12
+*.env
+.DS_Store
+__pycache__/
+*.pyc
+build/
+dist/

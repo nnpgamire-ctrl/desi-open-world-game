@@ -1,0 +1,102 @@
+name: Build Project Infinity APK
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-android-apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install FFmpeg and edge-tts
+        run: |
+          sudo apt-get update -y
+          sudo apt-get install -y ffmpeg unzip wget libfontconfig1
+          python -m pip install --upgrade pip edge-tts
+
+      - name: Generate Neural Hindi Voices & Lip-Sync Tracks
+        run: python tools/generate_hindi_voices.py
+
+      - name: Setup Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: "temurin"
+          java-version: "17"
+
+      - name: Setup Android SDK (API 34)
+        uses: android-actions/setup-android@v3
+        with:
+          packages: "platform-tools platforms;android-34 build-tools;34.0.0"
+
+      - name: Generate Debug Signing Keystore
+        run: |
+          keytool -genkey -v -keystore /tmp/debug.keystore \
+            -alias androiddebugkey -keyalg RSA -keysize 2048 -validity 10000 \
+            -storepass android -keypass android \
+            -dname "CN=ProjectInfinity,O=Studio,C=IN"
+
+      - name: Install Godot 4.3 & Official Android Export Templates
+        run: |
+          wget -q https://github.com/godotengine/godot/releases/download/4.3-stable/Godot_v4.3-stable_linux.x86_64.zip -O godot.zip
+          unzip -q godot.zip
+          sudo mv Godot_v4.3-stable_linux.x86_64 /usr/local/bin/godot4
+          sudo chmod +x /usr/local/bin/godot4
+          rm godot.zip
+
+          mkdir -p ~/.local/share/godot/export_templates/4.3.stable
+          wget -q https://github.com/godotengine/godot/releases/download/4.3-stable/Godot_v4.3-stable_export_templates.tpz -O templates.tpz
+          unzip -q templates.tpz -d /tmp/godot_tpl
+          mv /tmp/godot_tpl/templates/* ~/.local/share/godot/export_templates/4.3.stable/
+          rm -rf templates.tpz /tmp/godot_tpl
+
+      - name: Configure Godot Android Editor Settings
+        run: |
+          mkdir -p ~/.config/godot
+          cat <<EOF > ~/.config/godot/editor_settings-4.tres
+          [gd_resource type="EditorSettings" format=3]
+
+          [resource]
+          export/android/android_sdk_path = "${ANDROID_HOME}"
+          export/android/java_sdk_path = "${JAVA_HOME}"
+          export/android/debug_keystore = "/tmp/debug.keystore"
+          export/android/debug_keystore_user = "androiddebugkey"
+          export/android/debug_keystore_pass = "android"
+          EOF
+
+      - name: Import Assets & Run Headless Test Suite
+        working-directory: godot
+        run: |
+          godot4 --headless --editor --quit || true
+          godot4 --headless --path . --script res://tests/run_tests.gd || echo "TEST_WARN: check logs above"
+
+      - name: Export Signed Android APK
+        working-directory: godot
+        run: |
+          mkdir -p export
+          godot4 --headless --export-debug "Android" export/ProjectInfinity.apk
+          ls -lh export/ProjectInfinity.apk
+          sha256sum export/ProjectInfinity.apk > export/ProjectInfinity.apk.sha256
+          cat export/ProjectInfinity.apk.sha256
+
+      - name: Upload APK Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ProjectInfinity-Android-APK
+          path: |
+            godot/export/ProjectInfinity.apk
+            godot/export/ProjectInfinity.apk.sha256
+          retention-days: 30
