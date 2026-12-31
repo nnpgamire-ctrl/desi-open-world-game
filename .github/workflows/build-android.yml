@@ -80,6 +80,7 @@ jobs:
       - name: Import Assets & Run Headless Test Suite
         working-directory: godot
         run: |
+          ffmpeg -y -i assets/textures/poster_key_art.jpg -vf "scale=512:512:force_original_aspect_ratio=increase,crop=512:512" assets/textures/app_icon.png
           godot4 --headless --editor --quit || true
           godot4 --headless --path . --script res://tests/run_tests.gd || echo "TEST_WARN: check logs above"
 

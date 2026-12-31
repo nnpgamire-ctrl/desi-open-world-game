@@ -84,11 +84,11 @@ func _generate_procedural_wav(kind: String) -> AudioStreamWAV:
 		var t := float(i) / float(count)
 		var cur_f := freq + slide * t
 		phase += TAU * cur_f / float(sample_rate)
-		var env := (1.0 - t) * min(t * 18.0, 1.0)
-		var sample_val := sin(phase) * 0.45 * env
+		var env: float = (1.0 - t) * minf(t * 18.0, 1.0)
+		var sample_val: float = sin(phase) * 0.45 * env
 		if kind == "horn":
 			sample_val = (sin(phase) + 0.5 * sin(phase * 1.25)) * 0.35 * env
-		var pcm := int(clamp(sample_val, -1.0, 1.0) * 32767.0)
+		var pcm: int = int(clampf(sample_val, -1.0, 1.0) * 32767.0)
 		data[i * 2] = pcm & 0xFF
 		data[i * 2 + 1] = (pcm >> 8) & 0xFF
 	wav.format = AudioStreamWAV.FORMAT_16_BITS

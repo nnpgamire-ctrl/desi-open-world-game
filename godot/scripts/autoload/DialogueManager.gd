@@ -163,5 +163,5 @@ func _play_next_in_queue() -> void:
 		is_playing = false
 		dialogue_ended.emit(active_conversation_id)
 		return
-	var nxt := _conversation_queue.pop_front()
+	var nxt: String = str(_conversation_queue.pop_front())
 	play_line(nxt, active_conversation_id)
