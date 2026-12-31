@@ -92,7 +92,7 @@ func _input(event: InputEvent) -> void:
 				camera_touch_id = -1
 	elif event is InputEventScreenDrag:
 		if event.index == joystick_touch_id:
-			var delta_v := (event.position - joy_origin).limit_length(55.0)
+			var delta_v: Vector2 = (event.position - joy_origin).limit_length(55.0)
 			player.move_input_virtual = delta_v / 55.0
 			joy_knob.position = joy_base.position + Vector2(38, 38) + delta_v * 0.65
 		elif event.index == camera_touch_id:

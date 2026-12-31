@@ -114,7 +114,7 @@ func _build_skyline_and_districts() -> void:
 		var spec: Vector4 = tower_specs[i]
 		var w := spec.w
 		var h := spec.y
-		var col := palette[i % palette.size()]
+		var col: Color = palette[i % palette.size()]
 		var b := _static_box(Vector3(w, h, w * 0.85), Vector3(spec.x, h * 0.5, spec.z), col, 0.42, 0.35)
 		add_child(b)
 		# Glowing neon roof crown accent
