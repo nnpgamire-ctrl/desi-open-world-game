@@ -1,10 +1,10 @@
 extends CharacterBody3D
 class_name VehicleController
 
-@export var vehicle_id: String = "infinity_gt"
+@export var vehicle_id: String = "horizon_gt"
 @export var vehicle_type: String = "car"
-@export var display_name: String = "Infinity GT"
-@export var max_speed: float = 38.0
+@export var display_name: String = "Horizon GT Coupe"
+@export var max_speed: float = 40.0
 
 var is_player_driven: bool = false
 var throttle_input: float = 0.0

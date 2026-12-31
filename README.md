@@ -1,29 +1,22 @@
-# PROJECT INFINITY — Open World Next-Gen (Android-First)
+# THE DARK HORIZON CITY — Open World Action-Adventure (Android-First)
 
-Original open-world 3D action-adventure & multiplayer game built in **Godot 4.3** for Android (APK/AAB) and Desktop.
+Official realistic 3D open-world game built in **Godot 4.3** for Android APK & Desktop.
 
-## Cast & Story
-- **Hero (You)** — Street strategist wearing the black Crown jacket.
-- **Lucy** — Best friend, tech & getaway driver.
-- **RDX** — Heavy muscle & tactical brawler.
-- **Diya** — Undercover intelligence & negotiator.
-- **Zayn** — Drone & cyber specialist.
-- **Sheru** — White Lion syndicate boss in black/gold bespoke suit.
+## Cast (All Original — Zero Removed Characters)
+- **Aarav (You)** — Street leader in olive/black bomber jacket & shades.
+- **Lucy** — Stunt driver & street strategist.
+- **Phantom** — Masked hooded sniper & cyber drone hacker.
+- **Vikram Malik** — Bespoke-suited syndicate boss.
+- **RDX** — Heavy brawler in red bandana.
+- **Diya** — Undercover intelligence negotiator.
+- **Zayn** — Tech & aviation specialist.
 
-## Key Features
-- **Hindi Dubbing + Real-Time Lip Sync + Hinglish Subtitles:** Distinct neural Hindi voice profiles per character with zero-lag jaw/mouth animation and interactive choice bars.
-- **Connected Open-World City:** 16+ distinct districts (Downtown, Financial, Luxury & Regular Residential, Old Town, Market, Industrial, Harbour, Beach, Airport, Entertainment, Stadium, University, Hospital, Parks, Hills/Countryside) with dynamic 24h Day/Night cycle & Weather (Clear, Rain with wet roads, Fog, Storm).
-- **Vehicles & Traffic:** Sports Coupe, Muscle Sedan, SUV, Supercar, Motorcycle, City Bus, Police Cruiser, Speedboat, and Helicopter with real physics, suspension, lights, horn, nitro, and AI lane traffic.
-- **Enterable Interiors:** Safehouse Penthouse, Crown Drip Clothing Store, Turbo Garage, Desi Mart, Hospital, Police HQ.
-- **Missions, Combat & Wanted System:** 5-chapter story campaign, repeatable side jobs, non-graphic melee/gadget combat, 5-star Police pursuit/escape system, and Hospital respawn.
-- **Multiplayer:** Authoritative ENet dedicated/LAN server architecture with lobby, chat, moderation (mute/block/report), and server-validated economy.
-- **Mobile-First Controls & Optimization:** Dual touch joysticks, left-handed mode, controller support, Quality Presets (Low/Medium/High/Ultra), dynamic FPS cap.
-
-## Repository Structure
-- `godot/` — Complete Godot 4.3 project (`project.godot`, scenes, scripts, shaders, assets, automated tests)
-- `tools/` — Build-time Hindi neural voice generator (`generate_hindi_voices.py`), lip-sync analyzer, and asset validators
-- `docs/` — Production & compliance documentation
-- `.github/workflows/` — Automated CI validation, headless test suite, and Android APK build pipeline
-
-## Building Android APK
-Push to `main` or run the **Build Project Infinity APK** workflow in GitHub Actions to generate signed debug/release APKs automatically. See `ANDROID_BUILD.md` for details.
+## Graphics & Gameplay Features (v2.0 Upgrade)
+- **Generated PBR Texture Pipeline (`tools/generate_pbr_textures.py`):** Cracked wet asphalt (Albedo + Normal + Roughness), concrete sidewalk slabs, lit skyscraper curtain-wall glass, coastal stone/plaster storefronts, park grass.
+- **Sculpted Multi-Part 3D Models:** Detailed buildings with awnings/cornices/rooftop AC/antennas, traffic light gantries, streetlights, benches, trash bins, 10-frond palm trees, sculpted Red Horizon GT Coupe & Apex Hypercar with transparent glass interiors/alloy rims/LED lights, and smooth anatomical human rigs with 50Hz lip-sync jaw animation.
+- **Hindi Neural Dubbing + Hinglish Subtitles:** Distinct voice profiles via `edge-tts` + `ffmpeg` synchronized to 20ms RMS lip-sync frames.
+- **Live 2D Minimap Radar + Full Map Toggle**
+- **Active Police Chase AI (Wanted 1–5 Stars)**
+- **6 Furnished Enterable Interiors:** Penthouse Safehouse, Horizon Drip Clothing Store, Turbo Garage, City Mart, City Hospital Lobby, Police HQ Desk.
+- **Graphics Presets (`Low / Medium / High / Very High / Ultra`) + Photo Mode + Optional Diagnostics FPS Toggle** (hidden by default during gameplay).
+- **Direct Fast APK Download:** GitHub Releases publishes `TheDarkHorizonCity.apk` directly for one-click download!

@@ -1,25 +1,26 @@
 {
   "outfits": [
-    {"id": "crown_black", "name": "Crown Black Hoodie", "price": 0, "jacket": "#15161c", "accent": "#f5c542"},
-    {"id": "street_gold", "name": "Royal Gold Jacket", "price": 1500, "jacket": "#2a2210", "accent": "#ffd147"},
-    {"id": "neon_cyber", "name": "Cyber Neon White", "price": 2200, "jacket": "#d8e0eb", "accent": "#00e5ff"},
-    {"id": "crimson_boss", "name": "Syndicate Crimson", "price": 3000, "jacket": "#6e101c", "accent": "#ff5252"}
+    {"id": "crown_black", "name": "Olive Bomber Street", "price": 0, "jacket": "#2c342b", "accent": "#f5c542"},
+    {"id": "horizon_leather", "name": "Horizon Black Leather", "price": 1200, "jacket": "#111318", "accent": "#e5b73b"},
+    {"id": "street_gold", "name": "Royal Gold Jacket", "price": 1800, "jacket": "#2e2412", "accent": "#ffd147"},
+    {"id": "neon_cyber", "name": "Midnight White Tech", "price": 2400, "jacket": "#d8e0eb", "accent": "#00d4ff"},
+    {"id": "crimson_boss", "name": "Syndicate Crimson", "price": 3200, "jacket": "#6e101c", "accent": "#ff5252"}
   ],
   "vehicles": [
-    {"id": "infinity_gt", "name": "Infinity GT Coupe", "price": 0, "color": "#111622", "top_speed": 38.0},
-    {"id": "crown_suv", "name": "Crown Armored SUV", "price": 12000, "color": "#262c38", "top_speed": 28.0},
-    {"id": "thunder_bike", "name": "Thunder 900 Bike", "price": 8500, "color": "#c91e3a", "top_speed": 42.0},
-    {"id": "royal_supercar", "name": "Apex Hypercar", "price": 32000, "color": "#f5b726", "top_speed": 48.0},
-    {"id": "skyhawk_heli", "name": "SkyHawk Helicopter", "price": 65000, "color": "#1b2432", "top_speed": 35.0}
+    {"id": "horizon_gt", "name": "Horizon GT Coupe (Red)", "price": 0, "color": "#b8141f", "top_speed": 40.0},
+    {"id": "apex_hypercar", "name": "Horizon Apex Hypercar", "price": 32000, "color": "#0d1118", "top_speed": 50.0},
+    {"id": "crown_suv", "name": "Horizon Armored SUV", "price": 12000, "color": "#262c38", "top_speed": 30.0},
+    {"id": "thunder_bike", "name": "Crimson 900 Superbike", "price": 8500, "color": "#d4182a", "top_speed": 44.0},
+    {"id": "skyhawk_heli", "name": "SkyHawk Helicopter", "price": 65000, "color": "#161d28", "top_speed": 36.0}
   ],
   "properties": [
-    {"id": "safehouse_crown", "name": "Crown Hills Penthouse", "price": 0},
+    {"id": "safehouse_crown", "name": "Horizon Hills Penthouse", "price": 0},
     {"id": "harbour_loft", "name": "Harbour View Loft", "price": 25000},
     {"id": "beach_villa", "name": "Sunset Beach Villa", "price": 45000}
   ],
   "items": [
     {"id": "medkit", "name": "Medkit (+50 HP)", "price": 350},
-    {"id": "energy_drink", "name": "Desi Energy (+100 Stamina)", "price": 150},
+    {"id": "energy_drink", "name": "Energy Boost (+100 Stamina)", "price": 150},
     {"id": "repair_kit", "name": "Garage Repair Kit", "price": 500}
   ]
 }

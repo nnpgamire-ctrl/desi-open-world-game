@@ -21,12 +21,13 @@ var _conversation_queue: Array[String] = []
 const SPEAKER_NAMES := {
 	"hero": "Aarav (You)",
 	"lucy": "Lucy",
+	"phantom": "Phantom",
+	"vikram": "Vikram Malik",
 	"rdx": "RDX",
 	"diya": "Diya",
 	"zayn": "Zayn",
-	"sheru": "Sheru Boss",
-	"police": "Inspector Vikram",
-	"npc": "Naya Nagar Local"
+	"police": "Inspector Deshmukh",
+	"npc": "Horizon City Local"
 }
 
 func _ready() -> void:

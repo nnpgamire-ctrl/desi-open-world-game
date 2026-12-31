@@ -1,28 +1,28 @@
 {
   "intro_1": {
     "speaker": "lucy",
-    "hindi": "अरे आरव भाई! स्वागत है नया नगर में! देख क्या माहौल बना है, आज रात ये पूरा शहर अपना नाम याद रखेगा!",
-    "hinglish": "Are Aarav bhai! Swagat hai Naya Nagar mein! Dekh kya mahaul bana hai, aaj raat ye poora sheher apna naam yaad rakhega!",
+    "hindi": "अरे आरव! स्वागत है द डार्क होराइजन सिटी में! देख क्या शानदार माहौल बना है, आज रात ये पूरा शहर अपना नाम याद रखेगा!",
+    "hinglish": "Are Aarav! Swagat hai The Dark Horizon City mein! Dekh kya shandaar mahaul bana hai, aaj raat ye poora sheher apna naam yaad rakhega!",
     "next_id": "intro_2"
   },
   "intro_2": {
     "speaker": "hero",
-    "hindi": "सुन लूसी, सीधी बात कर। मेरी इनफिनिटी जीटी कार किसने उठाई है? नाम बता, अभी हिसाब करता हूँ!",
-    "hinglish": "Sun Lucy, seedhi baat kar. Meri Infinity GT car kisne uthayi hai? Naam bata, abhi hisaab karta hoon!",
+    "hindi": "सुन लूसी, सीधी बात कर। मेरी रेड होराइजन जीटी कार किसने चुराई है? नाम बता, अभी हिसाब करता हूँ!",
+    "hinglish": "Sun Lucy, seedhi baat kar. Meri red Horizon GT car kisne churayi hai? Naam bata, abhi hisaab karta hoon!",
     "next_id": "intro_3"
   },
   "intro_3": {
     "speaker": "rdx",
-    "hindi": "ओए बॉस! टेंशन मत ले, पोर्ट वाले गुंडों का काम है! बोल तो अभी जाकर उनका सारा अड्डा हिला दूँ!",
-    "hinglish": "Oye Boss! Tension mat le, port wale goondon ka kaam hai! Bol to abhi jaakar unka saara adda hila doon!",
+    "hindi": "ओए बॉस! टेंशन मत ले, पोर्ट वाले गुंडों का काम है! बोल तो अभी जाकर उनका पूरा अड्डा हिला दूँ!",
+    "hinglish": "Oye Boss! Tension mat le, port wale goondon ka kaam hai! Bol to abhi jaakar unka poora adda hila doon!",
     "choices": [
       {
-        "label": "Full power chalte hain! (Aggressive)",
+        "label": "Seedha Harbour chalte hain! (Aggressive)",
         "next_id": "intro_choice_a",
         "reward_cash": 500
       },
       {
-        "label": "Pehle Zayn se location trace karwa. (Smart)",
+        "label": "Pehle Phantom se location trace karwa. (Smart)",
         "next_id": "intro_choice_b",
         "reward_cash": 750
       }
@@ -34,42 +34,42 @@
     "hinglish": "Are wah! Yahi josh chahiye. RDX, gaadi nikaal, aaj sadak par sirf humari chalegi!"
   },
   "intro_choice_b": {
-    "speaker": "zayn",
-    "hindi": "सिस्टम लॉक हो गया है आरव! ड्रोन ने कार का सिग्नल हार्बर डॉक्स पर पकड़ लिया है। रास्ते का जीपीएस भेज दिया!",
-    "hinglish": "System lock ho gaya hai Aarav! Drone ne car ka signal Harbour Docks par pakad liya hai. Raaste ka GPS bhej diya!"
+    "speaker": "phantom",
+    "hindi": "सिग्नल लॉक हो गया है आरव! ड्रोन ने तेरी कार का जीपीएस हार्बर डॉक्स पर पकड़ लिया है। रास्ता स्क्रीन पर भेज दिया!",
+    "hinglish": "Signal lock ho gaya hai Aarav! Drone ne teri car ka GPS Harbour Docks par pakad liya hai. Raasta screen par bhej diya!"
   },
-  "sheru_meet_1": {
-    "speaker": "sheru",
-    "hindi": "शेरू की दुनिया में जो जुबान से फिसला, वो नक्शे से मिट गया। आ गया आरव... दम है तेरे में!",
-    "hinglish": "Sheru ki duniya mein jo zubaan se phisla, wo nakshe se mit gaya. Aa gaya Aarav... dum hai tere mein!",
-    "next_id": "sheru_meet_2"
+  "vikram_meet_1": {
+    "speaker": "vikram",
+    "hindi": "इस शहर में जो जुबान से फिसला, वो नक्शे से मिट गया। आ गया आरव... मान गए, दम है तेरे में!",
+    "hinglish": "Is sheher mein jo zubaan se phisla, wo nakshe se mit gaya. Aa gaya Aarav... maan gaye, dum hai tere mein!",
+    "next_id": "vikram_meet_2"
   },
-  "sheru_meet_2": {
+  "vikram_meet_2": {
     "speaker": "hero",
-    "hindi": "शेरू बॉस, इज्जत अपनी जगह है, पर जो मेरा है उसे वापस लेने आया हूँ। साफ बोल, किस तरफ है तू?",
-    "hinglish": "Sheru Boss, izzat apni jagah hai, par jo mera hai use wapas lene aaya hoon. Saaf bol, kis taraf hai tu?",
+    "hindi": "विक्रम मलिक, इज्जत अपनी जगह है, पर जो मेरा है उसे वापस लेने आया हूँ। साफ बोल, किस तरफ है तू?",
+    "hinglish": "Vikram Malik, izzat apni jagah hai, par jo mera hai use wapas lene aaya hoon. Saaf bol, kis taraf hai tu?",
     "choices": [
       {
         "label": "Saath milke syndicate khatam karte hain.",
-        "next_id": "sheru_deal",
+        "next_id": "vikram_deal",
         "reward_cash": 1000
       },
       {
         "label": "Apna kaam khud karunga, hat ja.",
-        "next_id": "sheru_respect",
+        "next_id": "vikram_respect",
         "reward_cash": 500
       }
     ]
   },
-  "sheru_deal": {
-    "speaker": "sheru",
-    "hindi": "हा हा! शाबाश छोक्रे! यही तेवर पसंद आया। डॉक्स का कंटेनर बचा ले, सारा शहर तेरा!",
-    "hinglish": "Ha ha! Shabaash chhokre! Yahi tewar pasand aaya. Docks ka container bacha le, saara sheher tera!"
+  "vikram_deal": {
+    "speaker": "vikram",
+    "hindi": "हा हा! शाबाश! यही तेवर पसंद आया। डॉक्स का कंटेनर बचा ले, पूरा होराइजन सिटी तेरे साथ खड़ा होगा!",
+    "hinglish": "Ha ha! Shabaash! Yahi tewar pasand aaya. Docks ka container bacha le, poora Horizon City tere saath khada hoga!"
   },
-  "sheru_respect": {
-    "speaker": "sheru",
-    "hindi": "अरे तेरा घमंड भी काबिले तारीफ है! जा, मैदान खुला है, जीत के दिखा!",
-    "hinglish": "Are tera ghamand bhi kaabile tareef hai! Ja, maidaan khula hai, jeet ke dikha!"
+  "vikram_respect": {
+    "speaker": "vikram",
+    "hindi": "अरे तेरा भरोसा भी काबिले तारीफ है! जा, मैदान खुला है, जीत के दिखा!",
+    "hinglish": "Are tera bharosa bhi kaabile tareef hai! Ja, maidaan khula hai, jeet ke dikha!"
   },
   "diya_intel_1": {
     "speaker": "diya",
@@ -89,24 +89,24 @@
   },
   "finale_1": {
     "speaker": "hero",
-    "hindi": "पूरी टीम साथ है। लूसी, आरडीएक्स, दिया, ज़ैन, शेरू... आज नया नगर के असली बादशाह हम हैं!",
-    "hinglish": "Poori team saath hai. Lucy, RDX, Diya, Zayn, Sheru... aaj Naya Nagar ke asli baadshah hum hain!",
+    "hindi": "पूरी टीम साथ है। लूसी, आरडीएक्स, दिया, ज़ैन, फैंटम, विक्रम... आज द डार्क होराइजन सिटी के असली बादशाह हम हैं!",
+    "hinglish": "Poori team saath hai. Lucy, RDX, Diya, Zayn, Phantom, Vikram... aaj The Dark Horizon City ke asli baadshah hum hain!",
     "next_id": "finale_2"
   },
   "finale_2": {
     "speaker": "rdx",
-    "hindi": "अरे क्या डायलॉग मारा है बॉस! अब क्राउन हमेशा हमारे नाम रहेगा!",
-    "hinglish": "Are kya dialogue maara hai Boss! Ab Crown hamesha humare naam rahega!"
+    "hindi": "अरे क्या डायलॉग मारा है बॉस! अब ताज हमेशा हमारे नाम रहेगा!",
+    "hinglish": "Are kya dialogue maara hai Boss! Ab taaj hamesha humare naam rahega!"
   },
   "npc_greet_1": {
     "speaker": "npc",
     "hindi": "ओए भाई! नया आया है क्या शहर में? क्राउन ड्रिप शॉप उधर मेन बाजार में है, एकदम झक्कास कपड़े मिलते हैं!",
-    "hinglish": "Oye bhai! Naya aaya hai kya sheher mein? Crown Drip shop udhar main bazaar mein hai, ekdam jhakaas kapde milte hain!"
+    "hinglish": "Oye bhai! Naya aaya hai kya sheher mein? Horizon Drip shop udhar main bazaar mein hai, ekdam jhakaas kapde milte hain!"
   },
   "npc_greet_2": {
     "speaker": "npc",
-    "hindi": "अरे संभल के गाड़ी चला यार, ट्रैफिक पुलिस आज बहुत गुस्से में घूम रही है!",
-    "hinglish": "Are sambhal ke gaadi chala yaar, traffic police aaj bahut gusse mein ghoom rahi hai!"
+    "hindi": "अरे संभल के गाड़ी चला यार, ट्रैफिक पुलिस आज पूरे शहर में गश्त पर है!",
+    "hinglish": "Are sambhal ke gaadi chala yaar, traffic police aaj poore sheher mein gasht par hai!"
   },
   "police_warn": {
     "speaker": "police",
@@ -115,7 +115,17 @@
   },
   "race_start": {
     "speaker": "lucy",
-    "hindi": "तीन, दो, एक... भाग! नाइट्रो दबा और स्ट्रीट रेस का रिकॉर्ड तोड़ दे!",
-    "hinglish": "Teen, do, ek... bhaag! Nitro daba aur street race ka record tod de!"
+    "hindi": "तीन, दो, एक... भाग! नाइट्रो दबा और कोस्टल स्ट्रीट रेस का रिकॉर्ड तोड़ दे!",
+    "hinglish": "Teen, do, ek... bhaag! Nitro daba aur coastal street race ka record tod de!"
+  },
+  "phantom_brief": {
+    "speaker": "phantom",
+    "hindi": "मैं छत से नज़र रख रहा हूँ आरव। जब सिग्नल मिले, गाड़ी से सीधा गैराज निकल जाना।",
+    "hinglish": "Main chhat se nazar rakh raha hoon Aarav. Jab signal mile, gaadi se seedha garage nikal jaana."
+  },
+  "safehouse_enter": {
+    "speaker": "hero",
+    "hindi": "वाह, अपना पेंटहाउस तैयार है। थोड़ा आराम करते हैं और अगला प्लान बनाते हैं।",
+    "hinglish": "Wah, apna penthouse taiyaar hai. Thoda aaram karte hain aur agla plan banate hain."
   }
 }

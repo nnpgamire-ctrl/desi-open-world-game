@@ -7,7 +7,7 @@ signal transaction_logged(entry: Dictionary)
 var wallet: int = 5000
 var bank_balance: int = 25000
 var inventory: Dictionary = {"medkit": 2, "energy_drink": 3, "repair_kit": 1}
-var owned_vehicles: Array[String] = ["infinity_gt"]
+var owned_vehicles: Array[String] = ["horizon_gt"]
 var owned_properties: Array[String] = ["safehouse_crown"]
 var transaction_history: Array[Dictionary] = []
 var _processed_nonces: Dictionary = {}
@@ -126,7 +126,7 @@ func deserialize(data: Dictionary) -> void:
 	bank_balance = int(data.get("bank_balance", 25000))
 	inventory = data.get("inventory", {}).duplicate()
 	owned_vehicles.clear()
-	for v in data.get("owned_vehicles", ["infinity_gt"]):
+	for v in data.get("owned_vehicles", ["horizon_gt"]):
 		owned_vehicles.append(str(v))
 	owned_properties.clear()
 	for p in data.get("owned_properties", ["safehouse_crown"]):
@@ -138,7 +138,7 @@ func reset() -> void:
 	wallet = 5000
 	bank_balance = 25000
 	inventory = {"medkit": 2, "energy_drink": 3, "repair_kit": 1}
-	owned_vehicles = ["infinity_gt"]
+	owned_vehicles = ["horizon_gt"]
 	owned_properties = ["safehouse_crown"]
 	transaction_history.clear()
 	wallet_changed.emit(wallet)

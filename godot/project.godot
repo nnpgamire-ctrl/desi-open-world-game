@@ -1,20 +1,15 @@
 ; Engine configuration file.
-; It's best edited using the editor UI and not directly,
-; since the parameters that go here are not all obvious.
-;
-; Format:
-;   [section] ; section goes between []
-;   param=value ; assign values to parameters
+; THE DARK HORIZON CITY — Godot 4.3 Android-First & PC-Ready
 
 config_version=5
 
 [application]
 
-config/name="Project Infinity"
-config/description="Open World Next-Gen Hindi Dubbed Action Adventure"
+config/name="The Dark Horizon City"
+config/description="The Dark Horizon City — Realistic Open-World Hindi Dubbed Action Adventure"
 run/main_scene="res://scenes/ui/MainMenu.tscn"
 config/features=PackedStringArray("4.3", "GL Compatibility")
-boot_splash/bg_color=Color(0.0392157, 0.0470588, 0.0862745, 1)
+boot_splash/bg_color=Color(0.03, 0.04, 0.08, 1)
 boot_splash/image="res://assets/textures/app_icon.png"
 boot_splash/fullsize=true
 config/icon="res://assets/textures/app_icon.png"
@@ -99,11 +94,11 @@ pointing/emulate_touch_from_mouse=true
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
 textures/vram_compression/import_etc2_astc=true
-environment/defaults/default_clear_color=Color(0.06, 0.09, 0.16, 1)
+environment/defaults/default_clear_color=Color(0.55, 0.72, 0.90, 1)
 
 [shader_globals]
 
 world_wetness={
 "type": "float",
-"value": 0.0
+"value": 0.18
 }

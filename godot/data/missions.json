@@ -1,7 +1,7 @@
 {
   "missions": [
     {
-      "id": "ch1_crown_rise",
+      "id": "ch1_horizon_rise",
       "chapter": 1,
       "title": "Naya Sheher, Nayi Kahani",
       "giver": "Lucy",
@@ -11,41 +11,42 @@
       "steps": [
         {
           "type": "reach",
-          "label": "Meet Lucy & RDX at Crown Plaza",
-          "target": [0, 1.5, 4],
+          "label": "Meet Lucy & RDX at Horizon Plaza",
+          "target": [0, 1.5, 6],
           "radius": 9.0,
           "dialogue_id": "intro_1"
         },
         {
           "type": "drive",
-          "label": "Drive your Infinity GT to Harbour Docks",
+          "label": "Drive your Red Horizon GT to Harbour Docks",
           "target": [110, 1.5, 85],
           "radius": 14.0,
-          "dialogue_id": "sheru_meet_1"
+          "dialogue_id": "vikram_meet_1"
         }
       ]
     },
     {
-      "id": "ch2_sheru_pact",
+      "id": "ch2_vikram_pact",
       "chapter": 2,
-      "title": "Sheru Ka Paigam",
-      "giver": "Sheru Boss",
+      "title": "Vikram Malik Ka Paigam",
+      "giver": "Vikram Malik",
       "reward_cash": 8500,
       "repeatable": false,
-      "requires": "ch1_crown_rise",
+      "requires": "ch1_horizon_rise",
       "steps": [
         {
           "type": "drive",
           "label": "Intercept rival stash at Industrial Zone",
           "target": [135, 1.5, -35],
           "radius": 14.0,
-          "dialogue_id": "sheru_deal"
+          "dialogue_id": "vikram_deal"
         },
         {
           "type": "reach",
           "label": "Return to Safehouse Penthouse",
-          "target": [-95, 1.5, -80],
-          "radius": 12.0
+          "target": [-16, 1.5, 22],
+          "radius": 10.0,
+          "dialogue_id": "safehouse_enter"
         }
       ]
     },
@@ -56,7 +57,7 @@
       "giver": "Diya",
       "reward_cash": 12000,
       "repeatable": false,
-      "requires": "ch2_sheru_pact",
+      "requires": "ch2_vikram_pact",
       "steps": [
         {
           "type": "reach",
@@ -67,16 +68,16 @@
         },
         {
           "type": "drive",
-          "label": "Escape to Beach Boardwalk",
+          "label": "Escape Police to Coastal Beach Boardwalk",
           "target": [0, 1.5, 130],
           "radius": 16.0
         }
       ]
     },
     {
-      "id": "ch4_zayn_blackout",
+      "id": "ch4_phantom_blackout",
       "chapter": 4,
-      "title": "Zayn Aur Blackout",
+      "title": "Phantom Aur Blackout",
       "giver": "Zayn",
       "reward_cash": 16000,
       "repeatable": false,
@@ -84,31 +85,31 @@
       "steps": [
         {
           "type": "reach",
-          "label": "Reach Airport Helipad",
+          "label": "Reach Airport SkyHawk Helipad",
           "target": [-140, 1.5, 95],
           "radius": 16.0,
           "dialogue_id": "zayn_heli_1"
         },
         {
           "type": "reach",
-          "label": "Fly/Drive over Infinity Stadium",
+          "label": "Fly/Drive over Horizon Arena Stadium",
           "target": [70, 1.5, -95],
           "radius": 22.0
         }
       ]
     },
     {
-      "id": "ch5_crown_finale",
+      "id": "ch5_horizon_finale",
       "chapter": 5,
-      "title": "Crown On Top (Finale)",
+      "title": "The Dark Horizon Crown (Finale)",
       "giver": "Full Crew",
       "reward_cash": 50000,
       "repeatable": false,
-      "requires": "ch4_zayn_blackout",
+      "requires": "ch4_phantom_blackout",
       "steps": [
         {
           "type": "reach",
-          "label": "Unite the Crew at Downtown Crown Plaza",
+          "label": "Unite the Crew at Downtown Horizon Plaza",
           "target": [0, 1.5, 0],
           "radius": 12.0,
           "dialogue_id": "finale_1"
